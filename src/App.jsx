@@ -8,6 +8,7 @@ import Header from "./components/Header/Header";
 import Footer from "./components/Footer/Footer";
 import Main from "./components/Main/Main";
 import Cart from "./components/Cart/Cart";
+import Contacts from "./components/Contacts/Contacts";
 
 function App() {
   const [cart, setCart] = useState([]);
@@ -60,6 +61,8 @@ function App() {
       </Routes>
 
       <Footer />
+      <Contacts/>
+      
     </div>
   );
 }

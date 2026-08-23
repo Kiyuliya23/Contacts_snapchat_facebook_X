@@ -1,0 +1,148 @@
+
+.contacts {
+  width: 100%;
+  min-height: 100vh;
+  background: #fff;
+  box-sizing: border-box;
+}
+.title {
+  font-family: var(--font-family);
+  font-weight: 600;
+  font-size: 40px;
+  line-height: 81%;
+  color: #000;
+  margin: 0;
+}
+
+.divider {
+  width: 100%;
+}
+
+.content {
+  display: flex;
+}
+
+.left {
+  width: 767px;
+}
+.contactsInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.contactText {
+  font-family: var(--font-family) !important;
+  font-weight: 400 !important;
+  font-size: 18px !important;
+  line-height: 81% !important;
+  color: rgba(0, 0, 0, 0.5);
+  opacity: 0.8;
+}
+.form {
+  width: 767px;
+}
+
+.fieldsRow {
+  display: flex;
+  gap: 39px;
+}
+
+.input {
+  width: 364px;
+}
+
+.input :global(.MuiOutlinedInput-root) {
+  width: 364px;
+  height: 66px;
+  border-radius: 10px;
+  background: #fafafa;
+}
+
+.input :global(.MuiOutlinedInput-notchedOutline) {
+  border: none;
+}
+
+.input :global(.MuiInputLabel-root) {
+  font-family: var(--font-family);
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.5);
+}
+.message {
+  width: 767px;
+  margin-top: 39px !important;
+}
+
+.message :global(.MuiOutlinedInput-root) {
+  width: 767px;
+  height: 116px;
+  border-radius: 10px;
+  background: #fafafa;
+  align-items: flex-start;
+}
+
+.message :global(.MuiOutlinedInput-notchedOutline) {
+  border: none;
+}
+
+.message :global(.MuiInputLabel-root) {
+  font-family: var(--font-family);
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.5);
+}
+
+.buttonWrapper {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 31px;
+}
+
+.submitButton {
+  width: 131px;
+  height: 53px;
+
+  border-radius: 10px !important;
+  background: #090d1a !important;
+
+  text-transform: none !important;
+}
+
+.socials {
+  width: 458px;
+  height: 221px;
+
+  box-sizing: border-box;
+
+  border-radius: 10px;
+  background: #fafafa;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.socialTitle {
+  font-family: var(--font-family) !important;
+  font-weight: 600 !important;
+  font-size: 20px !important;
+  line-height: 81% !important;
+
+  color: rgba(0, 0, 0, 0.7);
+  opacity: 0.8;
+}
+
+.socialLinks {
+  display: flex;
+  align-items: center;
+  gap: 50px;
+}
+
+.socialLinks a {
+  display: flex;
+}
+
+.socialIcon {
+  display: block;
+  width: 76px;
+  height: 76px;
+  object-fit: contain;
+}
